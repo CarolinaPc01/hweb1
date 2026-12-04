@@ -19,8 +19,11 @@ body {
 a {
     text-decoration: none;
 }
-a{
+a {
     border-bottom: 1px dotted;
+}
+a {
+    padding-bottom: 0.1em;
 }
 a:link {
     color: #C00;
