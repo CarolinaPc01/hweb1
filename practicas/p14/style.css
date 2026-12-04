@@ -103,6 +103,7 @@ a:active {
     color: #633;
     padding: 1em;
     padding-left: 55px;
+    border-radius: 20px;
 }
 
 #testimonials h2 {
