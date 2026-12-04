@@ -19,6 +19,9 @@ body {
 a {
     text-decoration: none;
 }
+a{
+    border-bottom: 1px dotted;
+}
 a:link {
     color: #C00;
 }
